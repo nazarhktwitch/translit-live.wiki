@@ -4,9 +4,9 @@ Welcome to the Ducky2Python Converter documentation. This tool allows you to con
 
 ## Table of Contents
 
-1. [Overview](https://github.com/nazarhktwitch/translit-live/wiki/Overview.md)
-2. [Installation Guide](https://github.com/nazarhktwitch/translit-live/wiki/Installation.md)
-3. [Usage Guide](https://github.com/nazarhktwitch/translit-live/wiki/Usage.md)
+1. [Overview](https://github.com/nazarhktwitch/translit-live/wiki/Overview)
+2. [Installation Guide](https://github.com/nazarhktwitch/translit-live/wiki/Installation)
+3. [Usage Guide](https://github.com/nazarhktwitch/translit-live/wiki/Usage)
 
 ## Quick Links
 
